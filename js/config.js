@@ -1,0 +1,1 @@
+const GAS_URL = 'TEMPEL_URL_EXEC_V2_DI_SINI';

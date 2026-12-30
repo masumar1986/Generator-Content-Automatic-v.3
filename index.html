@@ -1,0 +1,14 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Generator Konten Otomatis</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
+<form id="login" class="card"><h1>Generator Konten</h1><input name="username" placeholder="Nama pengguna" required><input name="pin" type="password" placeholder="PIN" required><button>Masuk</button></form>
+<div id="app" hidden><nav><b>✦ Generator Konten</b><button data-v="buat">Buat Konten</button><button data-v="riwayat">Riwayat</button><button data-v="grafik">Grafik</button><button data-v="users" class="adm">Pengguna</button><button id="keluar">Keluar</button></nav>
+<main>
+<section id="buat"><h1>Buat Konten</h1><div class="grid">
+<form id="gen" class="card"><label>Topik utama<textarea name="topik" required maxlength="500"></textarea></label><label>Target audiens<input name="audiens" required maxlength="200"></label>
+<label>Nada konten<select name="nada"><option>Santai<option>Edukatif<option>Lucu<option>Formal</select></label><label>Gambar (opsional, maks 5 MB)<input name="gambar" type="file" accept="image/jpeg,image/png,image/webp"></label><button>✦ Buat Konten</button></form>
+<div class="card"><h2>Hasil Draf</h2><div id="tabs"></div><div id="hasil" class="muted">Belum ada draf.</div></div></div></section>
+<section id="riwayat"><h1>Riwayat Konten</h1><div class="filter"><input id="cari" placeholder="Cari topik"><select id="fp"><option value="">Semua platform<option>YouTube<option>Instagram<option>TikTok<option>Facebook</select><select id="fs"><option value="">Semua status<option>Belum diunggah<option>Sudah diunggah</select><input id="ft" type="date"></div><div id="list"></div></section>
+<section id="grafik"><h1>Grafik</h1><div id="chart" class="card"></div></section>
+<section id="users"><h1>Kelola Pengguna</h1><form id="nu" class="card filter"><input name="nama" placeholder="Nama" required><input name="email" type="email" placeholder="Email" required><input name="username" placeholder="Username" required><select name="peran"><option>kreator<option>admin</select><button>Tambah</button></form><div id="ul"></div></section>
+</main></div><div id="toast" role="status"></div>
+<script src="js/config.js"></script><script src="js/app.js"></script><script src="js/v2.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="js/studio.js"></script></body></html>
